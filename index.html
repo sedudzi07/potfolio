@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ernest Sedudzi Hodofe | Computer Science Student</title>
+  <meta name="description" content="Portfolio of Ernest Sedudzi Hodofe, a Computer Science student at KNUST, Ghana, interested in AI and machine learning, software engineering and DevOps.">
+  <meta name="theme-color" content="#EAF6FF">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ernest Sedudzi Hodofe">
+  <meta property="og:description" content="Computer Science student at KNUST, Ghana, and aspiring software engineer.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Libre+Caslon+Display&display=swap">
+  <link rel="stylesheet" href="dist/output.css">
+  <script src="js/projects.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- Lucide icons (lucide.dev), inlined so only the ones used are loaded -->
+  <svg class="hidden" aria-hidden="true">
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10M7 17 17 7"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7M12 19V5"/></symbol>
+  </svg>
+
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-30 focus:bg-ocean focus:px-5 focus:py-3 focus:text-ice">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="wrap flex min-h-[4.5rem] flex-wrap items-center justify-between">
+      <a href="#home" class="flex min-h-[4.5rem] items-center font-display text-2xl">Ernest Sedudzi</a>
+
+      <button type="button" class="-mr-3 flex h-12 w-12 items-center justify-center lg:hidden" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu" data-menu-button>
+        <svg class="icon !h-6 !w-6" aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+
+      <nav id="site-nav" aria-label="Main" class="hidden w-full pb-6 pt-2 lg:block lg:w-auto lg:p-0" data-nav>
+        <ul class="flex flex-col items-start gap-1 lg:flex-row lg:gap-9">
+          <li><a class="nav-link" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#interests">Interests</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1" class="outline-none">
+
+    <!-- Hero -->
+    <section id="home" data-section>
+      <div class="wrap grid items-center gap-12 pb-20 pt-8 sm:pt-12 lg:grid-cols-12 lg:gap-8 lg:pb-24">
+        <div class="lg:col-span-7">
+          <h1 class="enter-fade text-hero">Hello, I'm Ernest Sedudzi.</h1>
+          <p class="enter mt-8 max-w-[34rem] text-lg leading-relaxed sm:text-xl sm:leading-relaxed" style="--delay:200ms">
+            A Computer Science student passionate about building meaningful technology and exploring the possibilities of software.
+          </p>
+          <div class="mt-10 flex flex-wrap gap-4">
+            <a href="#projects" class="enter" style="--delay:350ms"><span class="btn btn-primary">View My Work</span></a>
+            <a href="#contact" class="enter" style="--delay:470ms"><span class="btn btn-quiet">Get In Touch</span></a>
+          </div>
+          <p class="enter mt-12 flex items-center gap-2.5" style="--delay:600ms">
+            <svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg>
+            KNUST, Ghana
+          </p>
+        </div>
+
+        <figure class="enter-fade mx-auto w-full max-w-md lg:col-span-5 lg:max-w-none">
+          <div class="flex">
+            <div class="weave w-7 shrink-0 sm:w-10" aria-hidden="true"></div>
+            <img src="images/profile.jpg" width="720" height="1080" fetchpriority="high"
+              alt="Ernest smiling, wearing a white shirt and a black KNUST matriculation stole with green, gold and red woven bands."
+              class="aspect-[4/5] w-full min-w-0 object-cover object-[50%_45%]">
+          </div>
+          <figcaption class="mt-3 pl-10 text-sm text-ocean/80 sm:pl-[3.25rem]">Matriculation at KNUST. Photograph by Mamens Shot.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section border-t border-ocean/20" data-section>
+      <div class="wrap reveal grid gap-10 lg:grid-cols-12 lg:gap-8">
+        <h2 class="text-title lg:col-span-6">I like to understand how a thing works before I build on it.</h2>
+        <div class="max-w-[38rem] space-y-6 text-lg leading-relaxed lg:col-span-5 lg:col-start-8 lg:pt-3">
+          <p>
+            I'm Ernest Sedudzi Hodofe, a Computer Science student at Kwame Nkrumah University of Science and Technology and an aspiring software engineer. Programming is the part of the course I keep returning to in my own time.
+          </p>
+          <p>
+            When I get stuck, I break the problem into smaller pieces, get one of them working, and go from there. It is rarely the fastest route, but I come away knowing why the solution holds.
+          </p>
+          <p>
+            I'm still early in this and still learning. At the moment I'm strengthening my foundations in programming and the web, and following my curiosity into machine learning, software engineering and DevOps.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills: to add one, copy an <li> inside the right group -->
+    <section id="skills" class="section border-t border-ocean/20" data-section>
+      <div class="wrap">
+        <h2 class="reveal text-title">What I work with</h2>
+
+        <div class="reveal mt-14 grid gap-x-8 gap-y-3 border-t border-ocean/20 pt-8 lg:mt-20 lg:grid-cols-12">
+          <h3 class="font-sans text-lg font-semibold lg:col-span-3 lg:pt-5">Programming</h3>
+          <ul class="flex flex-wrap gap-x-10 font-display text-skill sm:gap-x-16 lg:col-span-9">
+            <li>C++</li>
+            <li>Java</li>
+            <li>Python</li>
+          </ul>
+        </div>
+
+        <div class="reveal mt-10 grid gap-x-8 gap-y-3 border-t border-ocean/20 pt-8 lg:grid-cols-12">
+          <h3 class="font-sans text-lg font-semibold lg:col-span-3 lg:pt-5">Web development</h3>
+          <ul class="flex flex-wrap gap-x-10 font-display text-skill sm:gap-x-16 lg:col-span-9">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects: content comes from js/projects.js -->
+    <section id="projects" class="section border-t border-ocean/20" data-section>
+      <div class="wrap">
+        <div class="reveal flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+          <h2 class="text-title">Projects</h2>
+          <a class="link" href="https://github.com/sedudzi07" target="_blank" rel="noopener">
+            <span>Browse my GitHub</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+          </a>
+        </div>
+        <div class="mt-12 lg:mt-16" data-projects>
+          <noscript><p class="text-lg">My project list needs JavaScript. You can see my code on GitHub instead.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career interests -->
+    <section id="interests" class="on-ocean section bg-ocean text-ice" data-section>
+      <div class="wrap">
+        <h2 class="reveal max-w-[14em] text-title">Three directions I want to grow in</h2>
+        <ol class="reveal mt-14 grid border-t border-ice/30 lg:mt-20 lg:grid-cols-3">
+          <li class="interest border-b border-ice/30 py-10 lg:border-b-0 lg:border-r lg:pb-4 lg:pr-10">
+            <p class="font-display text-5xl text-aqua">01</p>
+            <h3 class="mt-6 text-3xl leading-tight lg:mt-16 lg:min-h-[2.5em]">Artificial Intelligence &amp; Machine Learning</h3>
+            <p class="mt-4 max-w-[32rem] text-lg leading-relaxed">Exploring intelligent systems, machine learning models, data-driven solutions and AI-powered applications.</p>
+          </li>
+          <li class="interest border-b border-ice/30 py-10 lg:border-b-0 lg:border-r lg:px-10 lg:pb-4">
+            <p class="font-display text-5xl text-aqua">02</p>
+            <h3 class="mt-6 text-3xl leading-tight lg:mt-16 lg:min-h-[2.5em]">Software Engineering</h3>
+            <p class="mt-4 max-w-[32rem] text-lg leading-relaxed">Interested in designing, developing and maintaining reliable, scalable and efficient software applications.</p>
+          </li>
+          <li class="interest py-10 lg:pb-4 lg:pl-10">
+            <p class="font-display text-5xl text-aqua">03</p>
+            <h3 class="mt-6 text-3xl leading-tight lg:mt-16 lg:min-h-[2.5em]">DevOps Engineering</h3>
+            <p class="mt-4 max-w-[32rem] text-lg leading-relaxed">Exploring cloud infrastructure, automation, CI/CD pipelines and efficient software deployment.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section" data-section>
+      <div class="wrap grid gap-14 lg:grid-cols-12 lg:gap-8">
+        <div class="reveal lg:col-span-5">
+          <h2 class="text-title">Say hello</h2>
+          <p class="mt-6 max-w-[28rem] text-lg leading-relaxed">If you have a question, an idea or something you'd like to build together, I'd be glad to hear from you.</p>
+          <ul class="mt-8 space-y-2 text-lg">
+            <li><a class="link" href="mailto:eshodofe@gmail.com"><span>eshodofe@gmail.com</span></a></li>
+            <li><a class="link" href="https://github.com/sedudzi07" target="_blank" rel="noopener"><span>GitHub: sedudzi07</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></li>
+            <!-- TODO: replace both LinkedIn search links (here and in the footer) with the real profile URL -->
+            <li><a class="link" href="https://www.linkedin.com/search/results/people/?keywords=Ernest%20Hodofe" target="_blank" rel="noopener"><span>LinkedIn: Ernest Hodofe</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></li>
+          </ul>
+        </div>
+
+        <form class="reveal space-y-6 lg:col-span-6 lg:col-start-7" action="mailto:eshodofe@gmail.com" method="post" enctype="text/plain" data-contact-form>
+          <div class="grid gap-6 sm:grid-cols-2">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="name-error">
+              <p class="field-error" id="name-error"></p>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" maxlength="200" required aria-describedby="email-error">
+              <p class="field-error" id="email-error"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" maxlength="150" required aria-describedby="subject-error">
+            <p class="field-error" id="subject-error"></p>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" maxlength="1500" required aria-describedby="message-error"></textarea>
+            <p class="field-error" id="message-error"></p>
+          </div>
+          <div>
+            <button type="submit" class="btn btn-primary" data-submit>Write in email app</button>
+            <p class="mt-3 text-sm text-ocean/80" data-form-hint>This opens a ready-to-send draft in your own email app.</p>
+          </div>
+          <div role="status" data-form-status></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="on-ocean bg-ocean text-ice">
+    <div class="weave weave-x h-3" aria-hidden="true"></div>
+    <div class="wrap flex flex-col gap-8 py-12 lg:flex-row lg:items-center lg:justify-between">
+      <div>
+        <p class="font-display text-2xl">Ernest Sedudzi Hodofe</p>
+        <p class="mt-1 text-sm">&copy; <span data-year>2026</span> All rights reserved.</p>
+      </div>
+      <ul class="flex flex-wrap gap-x-8">
+        <li><a class="link" href="https://github.com/sedudzi07" target="_blank" rel="noopener"><span>GitHub</span></a></li>
+        <li><a class="link" href="https://www.linkedin.com/search/results/people/?keywords=Ernest%20Hodofe" target="_blank" rel="noopener"><span>LinkedIn</span></a></li>
+        <li><a class="link" href="https://www.snapchat.com/add/yb.sedudzi" target="_blank" rel="noopener"><span>Snapchat</span></a></li>
+      </ul>
+      <a class="btn self-start border-ice/50 hover:border-aqua hover:bg-aqua hover:text-ocean" href="#home">
+        Back to top<svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg>
+      </a>
+    </div>
+  </footer>
+</body>
+</html>
